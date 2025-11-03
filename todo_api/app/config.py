@@ -1,0 +1,1 @@
+SECRET_TOKEN = "meu-token-secreto-12323"
